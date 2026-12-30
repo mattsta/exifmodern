@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::PrintIM::Main":[0,280]},"version":"13.72"}
+{"GROUPS":{"0":"PrintIM","1":"PrintIM","2":"Printing"},"PRINT_CONV":"sprintf(\"0x%.8x\", $val)","PROCESS_PROC":"Image::ExifTool::PrintIM::ProcessPrintIM","TAGS":{"PrintIMVersion":[{"Description":"PrintIM Version","Name":"PrintIMVersion","PrintConv":null}]},"TAG_PREFIX":"PrintIM"}

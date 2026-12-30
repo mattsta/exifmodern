@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::Motorola::Main":[0,445]},"version":"13.72"}
+{"GROUPS":{"0":"MakerNotes","1":"Motorola","2":"Camera"},"TAGS":{"21760":[{"Name":"BuildNumber","Writable":"string"}],"21761":[{"Name":"SerialNumber","Writable":"string"}],"25632":[{"Condition":"$format eq \"string\"","Name":"CustomRendered","Writable":"string"}],"25808":[{"Name":"DriveMode","Writable":"string"}],"26206":[{"Name":"Sensor","Writable":"string"}],"26373":[{"Name":"ManufactureDate","Writable":"string"}]},"TAG_PREFIX":"Motorola"}

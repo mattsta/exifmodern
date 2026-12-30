@@ -1,0 +1,5 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::MinoltaRaw::Main":[0,120],"Image::ExifTool::MinoltaRaw::PRD":[121,131],"Image::ExifTool::MinoltaRaw::RIF":[253,380],"Image::ExifTool::MinoltaRaw::WBG":[634,112]},"version":"13.72"}
+{"TAGS":{"\u0000TTW":[{"WriteProc":"Image::ExifTool::WriteTIFF"}]},"WRITE_PROC":"Image::ExifTool::MinoltaRaw::WriteMRW"}
+{"CHECK_PROC":"Image::ExifTool::CheckBinaryData","DATAMEMBER":["0"],"WRITABLE":"1","WRITE_PROC":"Image::ExifTool::WriteBinaryData"}
+{"CHECK_PROC":"Image::ExifTool::CheckBinaryData","TAGS":{"60":[{"ValueConvInv":"$val / 100"}],"7":[{"Writable":"1"},{"Writable":"1"}],"76":[{"PrintConvInv":"$val=~/Auto/i ? 0 : $val","ValueConvInv":"$val / 100"}],"78":[{"PrintConvInv":"$val=~/Auto/i ? 0 : $val","ValueConvInv":"$val / 100"}],"80":[{"Writable":"0"}]},"WRITABLE":"1","WRITE_PROC":"Image::ExifTool::WriteBinaryData"}
+{"CHECK_PROC":"Image::ExifTool::CheckBinaryData","WRITABLE":"1","WRITE_PROC":"Image::ExifTool::WriteBinaryData"}

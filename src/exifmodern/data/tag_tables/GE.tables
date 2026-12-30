@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::GE::Main":[0,256]},"version":"13.72"}
+{"GROUPS":{"0":"MakerNotes","1":"GE","2":"Camera"},"TAGS":{"514":[{"Name":"Macro","PrintConv":{"lookup":{"0":"Off","1":"On"}},"Writable":"int16u"}],"519":[{"Format":"string","Name":"GEModel"}],"768":[{"Format":"string","Name":"GEMake"}]},"TAG_PREFIX":"GE"}

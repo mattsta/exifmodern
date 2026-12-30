@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::JXL::jbrd":[0,234]},"version":"13.72"}
+{"TAGS":{"JPEGReconstructionData":[{"KeepWhenDeleteAll":"1","Protected":"1","ValueConvInv":"$self->InverseFileName($val)","Writable":"1","WriteCheck":"\"May only delete this tag\""}]},"WRITE_PROC":"Image::ExifTool::JXL::Process_jbrd"}

@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::CaptureOne::Main":[0,237]},"version":"13.72"}
+{"GROUPS":{"0":"XML","1":"XML","2":"Image"},"PROCESS_PROC":"Image::ExifTool::XMP::ProcessXMP","TAGS":{"ColorCorrections":[{"Hidden":"1","Name":"ColorCorrections","ValueConv":"\\$val"}]},"TAG_PREFIX":"CaptureOne","VARS":{"ID_FMT":"none"}}

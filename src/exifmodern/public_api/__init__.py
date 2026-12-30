@@ -1,0 +1,131 @@
+"""Typed public request and result surfaces for ExifModern."""
+
+from __future__ import annotations
+
+lazy from exifmodern.public_api.capabilities import (
+    CapabilityDescriptor,
+    CapabilityQueryRequest,
+    CapabilityQueryResult,
+    query_capabilities,
+)
+lazy from exifmodern.public_api.inspection import (
+    FileInspectRequest,
+    FileInspectResult,
+    inspect_file,
+)
+lazy from exifmodern.public_api.privacy import (
+    PrivacyFileResult,
+    PrivacyRequest,
+    PrivacyResult,
+    PrivateItem,
+    find_private_data,
+    privacy_result_to_json_value,
+    remove_private_data,
+)
+lazy from exifmodern.public_api.reading import read_metadata
+lazy from exifmodern.public_api.requests import (
+    Diagnostic,
+    ExtensionFilter,
+    MetadataReadRecord,
+    MetadataReadRequest,
+    MetadataReadResult,
+    OutputFileOverwritePolicy,
+    OutputFileRoutingRequest,
+    OutputPerSourceFileRouting,
+    OutputPerTagFileRouting,
+    OutputRenderRequest,
+    OutputTagFileExtensionFilter,
+    PublicOperationStatus,
+    PublicPrintFormatTemplate,
+    PublicReadAlternateFile,
+    PublicReadCondition,
+    PublicReadFileOrder,
+    PublicReadSourceFile,
+    PublicReadTagExclusion,
+    RenderFormat,
+    UnsafeBinaryOutputPolicy,
+    UnsupportedReason,
+)
+lazy from exifmodern.public_api.serialization import (
+    capability_query_result_to_json_value,
+    file_inspect_result_to_json_value,
+    metadata_read_result_to_json_value,
+    output_file_routing_request_to_json_value,
+    output_render_request_to_json_value,
+    public_tag_lookup_result_to_json_value,
+)
+lazy from exifmodern.public_api.tag_lookup import (
+    PublicTagLookupRequest,
+    PublicTagLookupResult,
+    query_tag_lookup,
+)
+lazy from exifmodern.public_api.user_params import PublicUserParam
+lazy from exifmodern.public_api.writing import (
+    MetadataAssignment,
+    MetadataAssignmentOperation,
+    MetadataCopy,
+    MetadataWriteRequest,
+    MetadataWriteResult,
+    WritePolicy,
+    metadata_write_result_to_json_value,
+    write_metadata,
+)
+
+__all__ = [
+    "CapabilityDescriptor",
+    "CapabilityQueryRequest",
+    "CapabilityQueryResult",
+    "Diagnostic",
+    "ExtensionFilter",
+    "FileInspectRequest",
+    "FileInspectResult",
+    "MetadataAssignment",
+    "MetadataAssignmentOperation",
+    "MetadataCopy",
+    "MetadataReadRecord",
+    "MetadataReadRequest",
+    "MetadataReadResult",
+    "MetadataWriteRequest",
+    "MetadataWriteResult",
+    "OutputFileOverwritePolicy",
+    "OutputFileRoutingRequest",
+    "OutputPerSourceFileRouting",
+    "OutputPerTagFileRouting",
+    "OutputRenderRequest",
+    "OutputTagFileExtensionFilter",
+    "PrivacyFileResult",
+    "PrivacyRequest",
+    "PrivacyResult",
+    "PrivateItem",
+    "PublicOperationStatus",
+    "PublicPrintFormatTemplate",
+    "PublicReadAlternateFile",
+    "PublicReadCondition",
+    "PublicReadFileOrder",
+    "PublicReadSourceFile",
+    "PublicReadTagExclusion",
+    "PublicTagLookupRequest",
+    "PublicTagLookupResult",
+    "PublicUserParam",
+    "RenderFormat",
+    "UnsafeBinaryOutputPolicy",
+    "UnsupportedReason",
+    "WritePolicy",
+    "capability_query_result_to_json_value",
+    "file_inspect_result_to_json_value",
+    "find_private_data",
+    "inspect_file",
+    "metadata_read_result_to_json_value",
+    "metadata_write_result_to_json_value",
+    "output_file_routing_request_to_json_value",
+    "output_render_request_to_json_value",
+    "privacy_result_to_json_value",
+    "public_tag_lookup_result_to_json_value",
+    "query_capabilities",
+    "query_tag_lookup",
+    "read_metadata",
+    "remove_private_data",
+    "write_metadata",
+]
+
+_MODEL_EXPORTS = frozenset(__all__)

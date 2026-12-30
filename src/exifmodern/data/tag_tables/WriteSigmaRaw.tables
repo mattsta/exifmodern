@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::SigmaRaw::Properties":[0,138]},"version":"13.72"}
+{"TAGS":{"LENSMODEL":[{"SeparateTable":"Sigma LensType","ValueConvInv":"$val=~s/\\.\\d+$//; IsInt($val) ? sprintf(\"%x\",$val) : $val"}]}}

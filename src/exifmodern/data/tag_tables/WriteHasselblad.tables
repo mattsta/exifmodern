@@ -1,0 +1,5 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::Hasselblad::AFDiag":[0,144],"Image::ExifTool::Hasselblad::FocusInfo":[145,112],"Image::ExifTool::Hasselblad::Main":[258,481],"Image::ExifTool::Hasselblad::SubjectInfo":[740,112]},"version":"13.72"}
+{"CHECK_PROC":"Image::ExifTool::CheckBinaryData","TAGS":{"0":[{"Writable":"0"}]},"WRITABLE":"1","WRITE_PROC":"Image::ExifTool::WriteBinaryData"}
+{"CHECK_PROC":"Image::ExifTool::CheckBinaryData","WRITABLE":"1","WRITE_PROC":"Image::ExifTool::WriteBinaryData"}
+{"CHECK_PROC":"Image::ExifTool::Exif::CheckExif","TAGS":{"17":[{"Writable":"int32u"}],"18":[{"Writable":"int32u"}],"21":[{"Writable":"string"}],"22":[{"Writable":"int32u"}],"40":[{"Writable":"string"}],"5":[{"Writable":"int32u"}],"71":[{"Count":"7","PrintConvInv":"my @a=$val=~/\\d+/g; \"@a\"","Writable":"int16u"}],"74":[{"Writable":"int16u"}],"91":[{"Writable":"int32s"}],"96":[{"Writable":"string"}],"97":[{"Writable":"string"}]},"WRITE_PROC":"Image::ExifTool::Exif::WriteExif"}
+{"CHECK_PROC":"Image::ExifTool::CheckBinaryData","WRITABLE":"1","WRITE_PROC":"Image::ExifTool::WriteBinaryData"}

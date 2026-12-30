@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::Other::PFM":[0,367]},"version":"13.72"}
+{"GROUPS":{"0":"File","1":"File","2":"Image"},"TAGS":{"ByteOrder":[{"Name":"ByteOrder","PrintConv":"$val > 0 ? \"Big-endian\" : \"Little-endian\""}],"ColorSpace":[{"Name":"ColorSpace","PrintConv":{"lookup":{"PF":"RGB","Pf":"Monochrome"}}}],"ImageHeight":[{"Name":"ImageHeight"}],"ImageWidth":[{"Name":"ImageWidth"}]},"TAG_PREFIX":"Other_PFM","VARS":{"ID_FMT":"none"}}

@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::ZISRAW::Main":[0,389]},"version":"13.72"}
+{"GROUPS":{"0":"File","1":"File","2":"Image"},"PROCESS_PROC":"Image::ExifTool::ProcessBinaryData","TAGS":{"32":[{"Format":"int32u[2]","Name":"ZISRAWVersion","PrintConv":"$val =~ tr/ /./; $val"}],"48":[{"Format":"undef[16]","Name":"PrimaryFileGUID","ValueConv":"unpack(\"H*\",$val)"}],"64":[{"Format":"undef[16]","Name":"FileGUID","ValueConv":"unpack(\"H*\",$val)"}]},"TAG_PREFIX":"ZISRAW"}

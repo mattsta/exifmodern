@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::Scalado::Main":[0,431]},"version":"13.72"}
+{"FORMAT":"int32s","GROUPS":{"0":"APP4","1":"Scalado","2":"Image"},"PROCESS_PROC":"Image::ExifTool::Scalado::ProcessScalado","TAGS":{"HGHT":[{"Name":"PreviewImageHeight","ValueConv":"$val ? abs($val) : undef"}],"QUAL":[{"Name":"PreviewQuality","ValueConv":"$val ? abs($val) : undef"}],"SPMO":[{"Name":"DataLength","Unknown":"1"}],"WDTH":[{"Name":"PreviewImageWidth","ValueConv":"$val ? abs($val) : undef"}]},"TAG_PREFIX":"Scalado"}

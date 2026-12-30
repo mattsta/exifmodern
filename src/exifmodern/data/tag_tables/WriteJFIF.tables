@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::JFIF::Main":[0,274]},"version":"13.72"}
+{"CHECK_PROC":"Image::ExifTool::CheckBinaryData","DATAMEMBER":["2","3","5"],"TAGS":{"0":[{"Mandatory":"1"}],"2":[{"Mandatory":"1","Writable":"1"}],"3":[{"Mandatory":"1","Writable":"1"}],"5":[{"Mandatory":"1","Writable":"1"}]},"WRITE_PROC":"Image::ExifTool::WriteBinaryData"}

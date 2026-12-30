@@ -1,0 +1,3 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::GIF::Extensions":[0,169],"Image::ExifTool::GIF::Main":[170,39]},"version":"13.72"}
+{"TAGS":{"C2PA_GIF/":[{"Deletable":"1"}],"ICCRGBG1/012":[{"Writable":"2"}],"XMP Data/XMP":[{"Writable":"2"}]},"WRITE_PROC":"Image::ExifTool::GIF::Extensions/WRITE_PROC"}
+{"TAGS":{"Comment":[{"Writable":"2"}]}}

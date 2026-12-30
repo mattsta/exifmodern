@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::iWork::Main":[0,400]},"version":"13.72"}
+{"GROUPS":{"0":"XML","1":"XML","2":"Document"},"PROCESS_PROC":"Image::ExifTool::XMP::ProcessXMP","TAGS":{"authors":[{"Groups":{"2":"Author"},"Name":"Author"}],"comment":[{"Name":"Comment"}],"copyright":[{"Groups":{"2":"Author"},"Name":"Copyright"}],"keywords":[{"Name":"Keywords"}],"projects":[{"List":"1","Name":"Projects"}],"title":[{"Name":"Title"}]},"TAG_PREFIX":"iWork","VARS":{"ID_FMT":"none"}}

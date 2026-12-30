@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::APP12::Ducky":[0,363]},"version":"13.72"}
+{"TAGS":{"1":[{"PrintConvInv":"$val=~/(\\d+)/ ? $1 : undef","ValueConvInv":"pack(\"N\",$val)","Writable":"int32u"}],"2":[{"ValueConvInv":"pack(\"N\",length $val) . $self->Encode($val,\"UTF16\",\"MM\")"}],"3":[{"ValueConvInv":"pack(\"N\",length $val) . $self->Encode($val,\"UTF16\",\"MM\")"}]},"WRITABLE":"string","WRITE_PROC":"Image::ExifTool::APP12::WriteDucky"}

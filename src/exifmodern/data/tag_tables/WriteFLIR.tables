@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::FLIR::Main":[0,341]},"version":"13.72"}
+{"CHECK_PROC":"Image::ExifTool::Exif::CheckExif","TAGS":{"1":[{"Writable":"rational64u"}],"2":[{"Writable":"rational64u"}],"3":[{"PrintConvInv":"$val","Writable":"rational64u"}],"4":[{"Writable":"rational64u"}],"5":[{"Writable":"rational64u"}],"6":[{"Writable":"rational64u"}]},"WRITABLE":"1","WRITE_PROC":"Image::ExifTool::Exif::WriteExif"}

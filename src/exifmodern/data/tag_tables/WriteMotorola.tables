@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::Motorola::Main":[0,313]},"version":"13.72"}
+{"CHECK_PROC":"Image::ExifTool::Exif::CheckExif","TAGS":{"21760":[{"Writable":"string"}],"21761":[{"Writable":"string"}],"25632":[{"Writable":"string"}],"25808":[{"Writable":"string"}],"26206":[{"Writable":"string"}],"26373":[{"Writable":"string"}]},"WRITABLE":"1","WRITE_PROC":"Image::ExifTool::Exif::WriteExif"}

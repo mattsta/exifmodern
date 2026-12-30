@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::GE::Main":[0,151]},"version":"13.72"}
+{"CHECK_PROC":"Image::ExifTool::Exif::CheckExif","TAGS":{"514":[{"Writable":"int16u"}]},"WRITABLE":"1","WRITE_PROC":"Image::ExifTool::Exif::WriteExif"}

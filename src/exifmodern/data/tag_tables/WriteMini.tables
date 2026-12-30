@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::Mini::Main":[0,233]},"version":"13.72"}
+{"TAGS":{"exif":[{"WriteProc":"Image::ExifTool::WriteTIFF"}],"orientation_minus1":[{"SeparateTable":"EXIF Orientation","ValueConvInv":"$val - 1","Writable":"1"}]},"WRITE_GROUP":"Mini","WRITE_PROC":"Image::ExifTool::Mini::Write_mini"}

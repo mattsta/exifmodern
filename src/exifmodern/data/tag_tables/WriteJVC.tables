@@ -1,0 +1,2 @@
+{"functions":{},"shared":{},"tables":{"Image::ExifTool::JVC::Main":[0,97]},"version":"13.72"}
+{"CHECK_PROC":"Image::ExifTool::Exif::CheckExif","WRITE_PROC":"Image::ExifTool::Exif::WriteExif"}
